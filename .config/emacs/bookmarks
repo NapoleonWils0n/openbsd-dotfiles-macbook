@@ -5,9 +5,9 @@
 (("tasks"
   (filename . "~/git/personal/org/tasks.org")
   (front-context-string)
-  (rear-context-string . "content\n* Tasks\n")
-  (position . 28)
-  (last-modified 27432 7677 623822 787000))
+  (rear-context-string . "TARTUP: content\n")
+  (position . 20)
+  (last-modified 27432 8838 510462 97000))
 ("dotfiles"
  (filename . "~/git/openbsd/openbsd-dotfiles-macbook/openbsd-dotfiles-macbook.org")
  (front-context-string . "#+TITLE: Openbsd")
